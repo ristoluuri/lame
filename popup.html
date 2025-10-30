@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body {
+      font-family: sans-serif;
+      padding: 10px;
+      width: 200px;
+    }
+    button, input {
+      width: 100%;
+      margin: 5px 0;
+      padding: 8px;
+    }
+    ul {
+      padding-left: 16px;
+    }
+    li {
+      font-size: 12px;
+    }
+  </style>
+</head>
+<body>
+  <button id="toggle">Loading…</button>
+
+  <input id="site-input" type="text" placeholder="Add domain (e.g. youtube.com)">
+  <button id="add-site">Add to whitelist</button>
+
+  <h4>Whitelisted sites:</h4>
+  <ul id="whitelist"></ul>
+
+  <script src="popup.js"></script>
+</body>
+</html>

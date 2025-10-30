@@ -1,0 +1,63 @@
+/* ===========================================================
+   Lame Mode Styles – only apply when html has .lame-enabled
+   These styles intentionally reduce visual stimulation.
+   =========================================================== */
+
+/* Typography – soften and lowercase text for all headings, paragraphs, spans, links, list items, and divs */
+html.lame-enabled h1,
+html.lame-enabled h2,
+html.lame-enabled h3,
+html.lame-enabled h4,
+html.lame-enabled h5,
+html.lame-enabled h6,
+html.lame-enabled p,
+html.lame-enabled span,
+html.lame-enabled a,
+html.lame-enabled li,
+html.lame-enabled div {
+  font-weight: 300 !important;
+  color: #7a8ca3 !important;
+  letter-spacing: 0.2em !important;
+  text-transform: lowercase !important;
+}
+
+/* Inputs and textareas – leave them readable */
+html.lame-enabled input,
+html.lame-enabled textarea {
+  color: initial !important;
+  font-weight: initial !important;
+  text-transform: none !important;
+}
+
+/* Videos – leave unfiltered so playback works normally */
+html.lame-enabled video {
+  filter: none !important;
+}
+
+/* Remove rounded corners globally */
+html.lame-enabled * {
+  border-radius: 0 !important;
+}
+
+/* Background adjustments – ensure backgrounds display properly */
+html.lame-enabled div,
+html.lame-enabled span,
+html.lame-enabled a,
+html.lame-enabled li {
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+/* Images & SVGs – dim, blur, grayscale, and reduce contrast to make visuals boring */
+html.lame-enabled img,
+html.lame-enabled svg {
+  filter: grayscale(90%) brightness(80%) contrast(90%) blur(2px) !important;
+  image-rendering: pixelated !important;
+}
+
+/* Special case for Twitter/X – lighten image filter for tweets (videos remain unchanged) */
+html.lame-enabled.is-x div[data-testid="tweetPhoto"]:not(video) {
+  filter: grayscale(40%) brightness(85%) contrast(95%) !important;
+  image-rendering: pixelated !important;
+}
